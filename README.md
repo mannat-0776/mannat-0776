@@ -10,7 +10,7 @@
 Learning by building, exploring ideas, and turning concepts into practical software.
 
 [![GitHub](https://img.shields.io/badge/GitHub-mannat--0776-181717?style=for-the-badge&logo=github)](https://github.com/mannat-0776)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mannat-walia-dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/mannat-walia)
 
 </div>
 
