@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <!-- Modern GitHub profile banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0EA5E9&height=190&section=header&text=MANNAT%20WALIA&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Engineering%20Student%20%7C%20Python%20Developer&descAlignY=60&descSize=16" width="100%" alt="Mannat Walia profile banner" />
@@ -10,7 +10,7 @@
 Learning by building, exploring ideas, and turning concepts into practical software.
 
 [![GitHub](https://img.shields.io/badge/GitHub-mannat--0776-181717?style=for-the-badge&logo=github)](https://github.com/mannat-0776)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/mannat-walia)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mannat-walia/)
 
 </div>
 
@@ -41,15 +41,19 @@ I'm a Computer Engineering student interested in software development, AI, autom
 ### Database, Data & Analytics
 
 [![My Skills](https://skillicons.dev/icons?i=mysql,supabase)](https://skillicons.dev)
+
 <br/>
+
 <img src="https://img.shields.io/badge/Power%20BI-Learning-F2C811?style=for-the-badge&logo=powerbi&logoColor=111111" alt="Power BI" />
 <img src="https://img.shields.io/badge/NumPy-Learning-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
 <img src="https://img.shields.io/badge/Pandas-Learning-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
 
 ### APIs, Version Control & Creative Tools
 
-[![My Skills](https://skillicons.dev/icons?i=git,github,)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=git,github)](https://skillicons.dev)
+
 <br/>
+
 <img src="https://img.shields.io/badge/AI%20APIs-Exploring-6E56CF?style=for-the-badge" alt="AI APIs" />
 <img src="https://img.shields.io/badge/Canva-Learning-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
 
@@ -67,6 +71,7 @@ I'm a Computer Engineering student interested in software development, AI, autom
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=mannat-0776&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="Mannat's GitHub statistics" />
+
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mannat-0776&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
 
 <img src="https://streak-stats.demolab.com?user=mannat-0776&theme=tokyonight&hide_border=true" height="165" alt="GitHub contribution streak" />
@@ -78,7 +83,7 @@ I'm a Computer Engineering student interested in software development, AI, autom
 I'm always open to connecting with developers, learners, and people building interesting things.
 
 - **GitHub:** [@mannat-0776](https://github.com/mannat-0776)
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/mannat-walia-dev/)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/mannat-walia/)
 - **Email:** [maannatwalia05@gmail.com](mailto:maannatwalia05@gmail.com)
 
 <div align="center">
