@@ -1,6 +1,4 @@
-from pathlib import Path
-
-readme = r'''<div align="center">
+<div align="center">
 
 <!-- Modern GitHub profile banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0EA5E9&height=190&section=header&text=MANNAT%20WALIA&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Engineering%20Student%20%7C%20Python%20Developer&descAlignY=60&descSize=16" width="100%" alt="Mannat Walia profile banner" />
@@ -90,7 +88,3 @@ I'm always open to connecting with developers, learners, and people building int
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0EA5E9&height=100&section=footer" width="100%" alt="Footer banner" />
 
 </div>
-'''
-path = Path("/mnt/data/README.md")
-path.write_text(readme, encoding="utf-8")
-print(f"Created {path} ({path.stat().st_size} bytes)")
